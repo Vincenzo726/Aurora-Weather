@@ -1,0 +1,7 @@
+{
+  "name": "SkyCast AI Weather",
+  "description": "A modern, AI-powered weather mobile web app with real-time data, maps, and personalized suggestions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
